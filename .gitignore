@@ -25,6 +25,7 @@
 !/homework/week-[0-9][0-9]/lda-qda-analysis/SKILL.md
 !/homework/week-[0-9][0-9]/skill/
 !/homework/week-[0-9][0-9]/skill/skill.md
+!/homework/week-[0-9][0-9]/SKILL.md
 
 # Keep only final-project files.
 /project/*
